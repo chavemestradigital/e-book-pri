@@ -1,0 +1,81 @@
+    /* Variáveis de Cores (Paleta Profissional Escura) */
+    :root {
+        --cor-fundo-principal: #0a0a0a;
+        /* Preto quase absoluto */
+        --cor-fundo-secundario: #1a1a1a;
+        /* Cinza muito escuro para seções */
+        --cor-texto-principal: #ffffff;
+        /* Branco suave para alto contraste */
+        --cor-destaque: #FFD700;
+        /* Dourado Ouro (Luxo e Urgência) */
+        --cor-cta: #00FFFF;
+        /* Ciano (Modernidade e Ação) */
+    }
+
+    /* Configuração do Body (Dark Mode) */
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: var(--cor-fundo-principal);
+        color: var(--cor-texto-principal);
+        line-height: 1.6;
+    }
+
+    /* Tipografia Acessível e Profissional */
+    h1,
+    h2,
+    h3 {
+        font-weight: 700;
+    }
+
+    .display-4 {
+        color: var(--cor-destaque);
+    }
+
+    .text-acessivel {
+        font-size: 1.3rem;
+        /* Aumento da fonte para público-alvo */
+    }
+
+    /* Botão de CTA Elegante e Chamativo */
+    .btn-cta {
+        background-color: var(--cor-cta);
+        color: #1a1a1a;
+        /* Texto escuro no botão claro para máximo contraste */
+        font-size: 1.6rem;
+        font-weight: 900;
+        padding: 15px 35px;
+        border: 3px solid var(--cor-cta);
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-cta:hover {
+        background-color: #00E5E5;
+        /* Um ciano um pouco mais escuro no hover */
+        color: #000000;
+        transform: scale(1.03);
+        /* Efeito sutil de destaque */
+    }
+
+    /* Seção de Dores e Problemas */
+    .secao-dor {
+        background-color: var(--cor-fundo-secundario);
+        border-left: 5px solid #FF4500;
+        /* Laranja/Vermelho para "Alerta" */
+        padding: 30px;
+        margin-top: 40px;
+        box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+        /* Sombra suave ciano */
+    }
+
+    /* Estilo dos Tópicos (Melhoria de Copy) */
+    .lista-beneficios li {
+        font-size: 1.25rem;
+        margin-bottom: 15px;
+    }
+
+    .simbolo-check {
+        color: var(--cor-destaque);
+        font-weight: bold;
+        font-size: 1.5rem;
+        margin-right: 10px;
+    }
